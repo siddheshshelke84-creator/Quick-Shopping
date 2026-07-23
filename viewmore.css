@@ -1,0 +1,157 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+nav{
+    background-color: lightgoldenrodyellow;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-bottom: 2px solid black;
+    height: 80px;
+    position: sticky;
+    top: 0;
+}
+
+#logo{
+    height: 100%;
+    width: 130px;
+    border-radius: 100%;
+}
+#logo_box{
+    height: 100%;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    
+}
+#search_contener{
+   
+    height: 100%;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#search_contener > input{
+    
+    height: 40px;
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding-left: 10px;
+
+}
+
+#link{
+    height: 100%;
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#link > a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+
+.box{
+    display: flex;
+    height: 500px;
+    width: 80vw;
+    margin: auto;
+    margin-top: 40px;
+    border-radius: 40px;
+    box-shadow: 10px 10px 10px  rgb(69, 69, 69);
+
+}
+
+.leftbox{
+    background-color:white;
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 40px 0px 0px 40px;
+}
+
+.leftbox > img{
+    height: 350px;
+
+}
+
+.rightbox {
+    background-color:beige;
+    width: 60%;
+    padding: 60px;
+    border-radius: 0px 40px 40px 0px;
+
+}
+body{
+    background-color: snow;
+}
+
+.b{
+    height: 40px;
+    width: 200px;
+    border-radius: 20px;
+    margin-top: 100px;
+    margin-left: 30px;
+}
+
+
+
+#reviews{
+    height: 500px;
+    width: 80vw;
+    margin: auto;
+    margin-top: 40px;
+    border-radius: 40px;
+    box-shadow: 10px 10px 10px rgb(224,156,156);
+    background-color: antiquewhite;
+    padding: 30px;
+}
+
+#product ~ h1{
+    text-align: center;
+    margin-top: 30px;
+}
+
+.reviewhead{
+    display: flex;
+}
+
+.review_card{
+    background-color: rgb(221,167,167);
+    border-radius: 20px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+#newReview{
+    height: 60px;
+    width: 100%;
+    margin-top: 30px;
+    border-radius: 20px;
+    font-size: 20px;
+    padding-left: 10px;
+border: 1px solid gray;
+}
+
+#newReview ~ button{
+    height: 40px;
+    width: 200px;
+    border-radius: 20px;
+    margin-top: 25px;
+    
+}
+
+
+
+
